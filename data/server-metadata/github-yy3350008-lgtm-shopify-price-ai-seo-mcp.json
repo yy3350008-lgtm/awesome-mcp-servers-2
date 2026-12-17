@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yy3350008-lgtm-shopify-price-ai-seo-mcp",
+  "source": {
+    "projectUrl": "https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp"
+  },
+  "description": "Zero-dependency Python MCP server, CLI, .mcpb bundle, and GitHub Action for live Shopify competitor price/discount/stock monitoring and AI Search (GEO), llms.txt, AI crawler, and Schema.org website audits.",
+  "links": {
+    "repo": "https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp",
+    "docs": "https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp#readme"
+  },
+  "install": {
+    "commands": [
+      "uvx --from git+https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp shopify-seo-mcp mcp"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Demo mode runs offline with zero API key; live runs use free-tier APIFY_TOKEN ($5/mo free credit = ~1,500+ runs)."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf"
+  ],
+  "license": "MIT"
+}
